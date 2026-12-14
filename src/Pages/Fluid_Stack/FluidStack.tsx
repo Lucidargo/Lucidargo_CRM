@@ -6,6 +6,7 @@ import {
 } from 'lucide-react';
 import toast from 'react-hot-toast';
 import { downloadCSV } from '../../utils/helpers';
+import ThemeToggle from '../../components/common/ThemeToggle';
 
 /* ─────────────────────────────────────────
    Constants
@@ -377,6 +378,8 @@ export default function FluidStack() {
 
         {/* Right */}
         <div className="flex items-center gap-2 shrink-0">
+          <ThemeToggle compact />
+
           {/* Export */}
           <button type="button" onClick={handleExportCSV}
             className="w-8 h-8 rounded border border-emerald-200 bg-emerald-50/50 hover:bg-emerald-100/60 text-emerald-600 flex items-center justify-center transition cursor-pointer">

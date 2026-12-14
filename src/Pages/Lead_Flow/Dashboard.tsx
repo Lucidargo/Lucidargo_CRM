@@ -297,11 +297,11 @@ export default function Dashboard() {
 
         <div
           onClick={() => navigate('/pipeline')}
-          className="stats-box animate-fade-up bg-gradient-to-br from-[#EEFCF4] to-[#DDF5E8] border border-[#C5EED7] rounded-[5px] p-4 shadow-card flex items-center justify-between gap-3 cursor-pointer hover:-translate-y-0.5 hover:shadow-md transition-all duration-300 group"
+          className="stats-box pastel-emerald animate-fade-up bg-gradient-to-br from-[#EEFCF4] to-[#DDF5E8] border border-[#C5EED7] rounded-[5px] p-4 shadow-card flex items-center justify-between gap-3 cursor-pointer hover:-translate-y-0.5 hover:shadow-md transition-all duration-300 group"
           style={{ animationDelay: '240ms' }}
         >
           <div className="flex items-center gap-3 min-w-0">
-            <div className="w-11 h-11 rounded-[5px] bg-[#C8F3DB] text-[#059669] flex items-center justify-center shrink-0">
+            <div className="pastel-icon w-11 h-11 rounded-[5px] bg-[#C8F3DB] text-[#059669] flex items-center justify-center shrink-0">
               <Trophy className="h-5 w-5" />
             </div>
             <div className="min-w-0">
@@ -317,11 +317,11 @@ export default function Dashboard() {
 
         <div
           onClick={() => navigate('/leads')}
-          className="stats-box animate-fade-up bg-gradient-to-br from-[#FFF9EB] to-[#FDEFC8] border border-[#FCE1A6] rounded-[5px] p-4 shadow-card flex items-center justify-between gap-3 cursor-pointer hover:-translate-y-0.5 hover:shadow-md transition-all duration-300 group"
+          className="stats-box pastel-amber animate-fade-up bg-gradient-to-br from-[#FFF9EB] to-[#FDEFC8] border border-[#FCE1A6] rounded-[5px] p-4 shadow-card flex items-center justify-between gap-3 cursor-pointer hover:-translate-y-0.5 hover:shadow-md transition-all duration-300 group"
           style={{ animationDelay: '280ms' }}
         >
           <div className="flex items-center gap-3 min-w-0">
-            <div className="w-11 h-11 rounded-[5px] bg-[#FDE6B0] text-[#D97706] flex items-center justify-center shrink-0">
+            <div className="pastel-icon w-11 h-11 rounded-[5px] bg-[#FDE6B0] text-[#D97706] flex items-center justify-center shrink-0">
               <Sparkles className="h-5 w-5" />
             </div>
             <div className="min-w-0">
@@ -337,11 +337,11 @@ export default function Dashboard() {
 
         <div
           onClick={() => navigate('/follow-ups')}
-          className="stats-box animate-fade-up bg-gradient-to-br from-[#F6F2FF] to-[#EAE0FF] border border-[#D9CAFD] rounded-[5px] p-4 shadow-card flex items-center justify-between gap-3 cursor-pointer hover:-translate-y-0.5 hover:shadow-md transition-all duration-300 group"
+          className="stats-box pastel-violet animate-fade-up bg-gradient-to-br from-[#F6F2FF] to-[#EAE0FF] border border-[#D9CAFD] rounded-[5px] p-4 shadow-card flex items-center justify-between gap-3 cursor-pointer hover:-translate-y-0.5 hover:shadow-md transition-all duration-300 group"
           style={{ animationDelay: '320ms' }}
         >
           <div className="flex items-center gap-3 min-w-0">
-            <div className="w-11 h-11 rounded-[5px] bg-[#E3D3FF] text-[#6D28D9] flex items-center justify-center shrink-0">
+            <div className="pastel-icon w-11 h-11 rounded-[5px] bg-[#E3D3FF] text-[#6D28D9] flex items-center justify-center shrink-0">
               <CalendarClock className="h-5 w-5" />
             </div>
             <div className="min-w-0">
@@ -438,7 +438,7 @@ export default function Dashboard() {
 
             <div
               onClick={() => navigate('/analytics')}
-              className="stats-box p-4 rounded-[5px] border border-emerald-200 bg-gradient-to-br from-[#ECFDF5] to-[#D1FAE5]/70 flex items-center justify-between gap-3 cursor-pointer hover:shadow-sm transition"
+              className="stats-box pastel-emerald p-4 rounded-[5px] border border-emerald-200 bg-gradient-to-br from-[#ECFDF5] to-[#D1FAE5]/70 flex items-center justify-between gap-3 cursor-pointer hover:shadow-sm transition"
             >
               <div>
                 <p className="text-xs font-extrabold text-emerald-900">Overall Win Efficiency</p>

@@ -19,6 +19,7 @@ import {
 } from 'lucide-react';
 import toast from 'react-hot-toast';
 import { formatINR, downloadCSV } from '../../utils/helpers';
+import ThemeToggle from '../../components/common/ThemeToggle';
 
 /* ─────────────────────────────────────────────────────────────
    Available Leads Requirements for Multi-Tag Checklist
@@ -565,6 +566,7 @@ export default function BillLog() {
 
         {/* RIGHT ACTION BUTTONS */}
         <div className="flex items-center gap-2 ml-auto shrink-0 pl-2">
+          <ThemeToggle compact className="h-9" />
           
           {/* Export to CSV Icon Button */}
           <button

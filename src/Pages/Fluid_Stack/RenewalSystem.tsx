@@ -24,6 +24,7 @@ import {
 import toast from 'react-hot-toast';
 import KpiCard from '../../components/dashboard/KpiCard';
 import Avatar from '../../components/common/Avatar';
+import ThemeToggle from '../../components/common/ThemeToggle';
 
 /* ─────────────────────────────────────────────────────────
    Date helpers & Urgency calculation
@@ -318,6 +319,8 @@ export default function RenewalSystem() {
               </button>
             )}
           </div>
+
+          <ThemeToggle compact className="h-9" />
 
           <button
             type="button"

@@ -18,6 +18,7 @@ import {
 } from 'lucide-react';
 import toast from 'react-hot-toast';
 import { downloadCSV } from '../../utils/helpers';
+import ThemeToggle from '../../components/common/ThemeToggle';
 
 /* ─────────────────────────────────────────────────────────────
    Available Requirement Categories
@@ -389,6 +390,7 @@ export default function ProjectionLog() {
 
         {/* RIGHT ACTION BUTTONS */}
         <div className="flex items-center gap-2.5 ml-auto shrink-0 pl-2">
+          <ThemeToggle compact className="h-9" />
           
           {/* Export to CSV Icon Button */}
           <button

@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Download, Plus, Search, CheckCircle2, X } from 'lucide-react';
 import { OWNERS, REQUIREMENTS, STATUSES } from '../../utils/constants';
+import ThemeToggle from '../common/ThemeToggle';
 
 export default function LeadFilters({
   filters,
@@ -199,6 +200,7 @@ export default function LeadFilters({
         )}
 
         {/* COMMIT BUTTON (Added left and right padding: px-7) */}
+        <ThemeToggle compact className="h-9" />
         <button
           type="button"
           onClick={onCommit}

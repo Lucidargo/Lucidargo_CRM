@@ -504,10 +504,10 @@ export default function WebAppDashboard() {
         <div
           onClick={() => navigate('/web-app/app-suite')}
           style={{ animationDelay: '240ms' }}
-          className="stats-box animate-fade-up bg-gradient-to-br from-[#EEFCF4] to-[#DDF5E8] border border-[#C5EED7] rounded-[5px] p-4 shadow-card flex items-center justify-between gap-3 cursor-pointer hover:-translate-y-0.5 hover:shadow-md transition-all duration-300 group"
+          className="stats-box pastel-emerald animate-fade-up bg-gradient-to-br from-[#EEFCF4] to-[#DDF5E8] border border-[#C5EED7] rounded-[5px] p-4 shadow-card flex items-center justify-between gap-3 cursor-pointer hover:-translate-y-0.5 hover:shadow-md transition-all duration-300 group"
         >
           <div className="flex items-center gap-3 min-w-0">
-            <div className="w-11 h-11 rounded-[5px] bg-[#C8F3DB] text-[#059669] flex items-center justify-center shrink-0">
+            <div className="pastel-icon w-11 h-11 rounded-[5px] bg-[#C8F3DB] text-[#059669] flex items-center justify-center shrink-0">
               <CheckCircle2 className="h-5 w-5" />
             </div>
             <div className="min-w-0">
@@ -524,10 +524,10 @@ export default function WebAppDashboard() {
         <div
           onClick={() => navigate('/web-app/app-suite')}
           style={{ animationDelay: '280ms' }}
-          className="stats-box animate-fade-up bg-gradient-to-br from-[#FFF9EB] to-[#FDEFC8] border border-[#FCE1A6] rounded-[5px] p-4 shadow-card flex items-center justify-between gap-3 cursor-pointer hover:-translate-y-0.5 hover:shadow-md transition-all duration-300 group"
+          className="stats-box pastel-amber animate-fade-up bg-gradient-to-br from-[#FFF9EB] to-[#FDEFC8] border border-[#FCE1A6] rounded-[5px] p-4 shadow-card flex items-center justify-between gap-3 cursor-pointer hover:-translate-y-0.5 hover:shadow-md transition-all duration-300 group"
         >
           <div className="flex items-center gap-3 min-w-0">
-            <div className="w-11 h-11 rounded-[5px] bg-[#FDE6B0] text-[#D97706] flex items-center justify-center shrink-0">
+            <div className="pastel-icon w-11 h-11 rounded-[5px] bg-[#FDE6B0] text-[#D97706] flex items-center justify-center shrink-0">
               <Smartphone className="h-5 w-5" />
             </div>
             <div className="min-w-0">
@@ -544,10 +544,10 @@ export default function WebAppDashboard() {
         <div
           onClick={() => navigate('/web-app/renewals')}
           style={{ animationDelay: '320ms' }}
-          className="stats-box animate-fade-up bg-gradient-to-br from-[#F6F2FF] to-[#EAE0FF] border border-[#D9CAFD] rounded-[5px] p-4 shadow-card flex items-center justify-between gap-3 cursor-pointer hover:-translate-y-0.5 hover:shadow-md transition-all duration-300 group"
+          className="stats-box pastel-violet animate-fade-up bg-gradient-to-br from-[#F6F2FF] to-[#EAE0FF] border border-[#D9CAFD] rounded-[5px] p-4 shadow-card flex items-center justify-between gap-3 cursor-pointer hover:-translate-y-0.5 hover:shadow-md transition-all duration-300 group"
         >
           <div className="flex items-center gap-3 min-w-0">
-            <div className="w-11 h-11 rounded-[5px] bg-[#E3D3FF] text-[#6D28D9] flex items-center justify-center shrink-0">
+            <div className="pastel-icon w-11 h-11 rounded-[5px] bg-[#E3D3FF] text-[#6D28D9] flex items-center justify-center shrink-0">
               <Package className="h-5 w-5" />
             </div>
             <div className="min-w-0">
@@ -669,7 +669,7 @@ export default function WebAppDashboard() {
               </span>
             </div>
 
-            <div className="stats-box p-4 rounded-[5px] border border-emerald-200 bg-gradient-to-br from-[#ECFDF5] to-[#D1FAE5]/70 flex items-center justify-between gap-3">
+            <div className="stats-box pastel-emerald p-4 rounded-[5px] border border-emerald-200 bg-gradient-to-br from-[#ECFDF5] to-[#D1FAE5]/70 flex items-center justify-between gap-3">
               <div>
                 <p className="text-xs font-extrabold text-emerald-900">Overall Delivery Readiness</p>
                 <p className="text-2xl font-black text-emerald-700 tabular-nums mt-0.5">{stats.avgProgress}% Ready</p>

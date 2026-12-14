@@ -266,3 +266,390 @@ input[type="month"],
 .animate-float-reverse {
   animation: floatReverseSlow 9s ease-in-out infinite;
 }
+
+
+/* ══════════════════════════════════════════════════════════════
+   SMOOTH THEME SWITCHING VIEW TRANSITIONS & ANIMATIONS
+══════════════════════════════════════════════════════════════ */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+::view-transition-old(root) {
+  z-index: 1;
+}
+::view-transition-new(root) {
+  z-index: 9999;
+}
+
+.theme-transitioning *,
+.theme-transitioning *::before,
+.theme-transitioning *::after {
+  transition: background-color 320ms cubic-bezier(0.16, 1, 0.3, 1),
+              border-color 320ms cubic-bezier(0.16, 1, 0.3, 1),
+              color 240ms ease,
+              box-shadow 320ms ease !important;
+}
+
+/* ══════════════════════════════════════════════════════════════
+   LUCIDARGO OBSIDIAN DARK MODE DESIGN SYSTEM
+   (Excludes .la-invoice-page & .la-direct-print-portal print paper)
+══════════════════════════════════════════════════════════════ */
+html.dark {
+  color-scheme: dark;
+}
+
+html.dark body {
+  background-color: #0B0A1A !important;
+  color: #E2E8F0;
+  background-image:
+    radial-gradient(circle at 86% 8%, rgba(139, 92, 246, 0.16) 0%, transparent 44%),
+    radial-gradient(circle at 14% 86%, rgba(79, 70, 229, 0.13) 0%, transparent 46%) !important;
+}
+
+html.dark ::-webkit-scrollbar-thumb {
+  background: #2E2B52;
+}
+html.dark ::-webkit-scrollbar-track {
+  background: #0F0E22;
+}
+
+html.dark :focus-visible {
+  outline-color: #8B5CF6;
+}
+
+/* Cards & Elevated Surfaces */
+html.dark .card:not(.la-invoice-page):not(.la-direct-print-portal),
+html.dark :not(.la-invoice-page):not(.la-invoice-page *):not(.la-direct-print-portal):not(.la-direct-print-portal *) > .bg-white,
+html.dark .bg-white:not(.la-invoice-page):not(.la-invoice-page *):not(.la-direct-print-portal):not(.la-direct-print-portal *),
+html.dark .bg-white\/95:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark .bg-white\/90:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark .bg-white\/85:not(.la-invoice-page *):not(.la-direct-print-portal *) {
+  background-color: #141328 !important;
+  border-color: #2A274B;
+}
+
+html.dark .bg-white\/80:not(.la-invoice-page *):not(.la-direct-print-portal *) {
+  background-color: rgba(26, 24, 52, 0.85) !important;
+}
+
+html.dark .bg-\[\#F4F6FB\],
+html.dark .bg-\[\#E9EEF4\],
+html.dark .bg-\[\#F8F7FC\] {
+  background-color: #0B0A1A !important;
+}
+
+html.dark .bg-\[\#F8FAFC\]:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark .bg-\[\#FAF9FD\]:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark .bg-\[\#FAF8FF\]:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark .bg-\[\#F6F8FC\]:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark .bg-slate-50:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark .bg-slate-50\/50:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark .bg-slate-50\/70:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark .bg-slate-50\/80:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark .bg-slate-50\/90:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark .bg-gray-50:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark .bg-\[\#eeeef2\]\/60:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark .bg-\[\#eeeef2\]\/70:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark .bg-\[\#eeeef2\]:not(.la-invoice-page *):not(.la-direct-print-portal *) {
+  background-color: #1A1834 !important;
+}
+
+html.dark .bg-slate-100:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark .bg-slate-100\/70:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark .bg-gray-100:not(.la-invoice-page *):not(.la-direct-print-portal *) {
+  background-color: #211F40 !important;
+}
+
+html.dark .bg-slate-200:not(.la-invoice-page *):not(.la-direct-print-portal *) {
+  background-color: #2B2852 !important;
+}
+
+/* Hover Backgrounds */
+html.dark .hover\:bg-slate-50:hover:not(.la-invoice-page *),
+html.dark .hover\:bg-slate-50\/60:hover:not(.la-invoice-page *),
+html.dark .hover\:bg-slate-50\/70:hover:not(.la-invoice-page *),
+html.dark .hover\:bg-\[\#F8FAFC\]:hover:not(.la-invoice-page *),
+html.dark .hover\:bg-\[\#FAF9FD\]:hover:not(.la-invoice-page *),
+html.dark .hover\:bg-\[\#FAF8FF\]:hover:not(.la-invoice-page *) {
+  background-color: #1E1C3B !important;
+}
+
+html.dark .hover\:bg-slate-100:hover:not(.la-invoice-page *),
+html.dark .hover\:bg-slate-100\/70:hover:not(.la-invoice-page *),
+html.dark .hover\:bg-slate-200:hover:not(.la-invoice-page *) {
+  background-color: #262348 !important;
+}
+
+html.dark .hover\:bg-\[\#F5F3FF\]:hover:not(.la-invoice-page *),
+html.dark .hover\:bg-\[\#F8F7FF\]:hover:not(.la-invoice-page *) {
+  background-color: rgba(124, 58, 237, 0.16) !important;
+}
+
+/* Borders & Dividers */
+html.dark .border-line:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark .border-\[\#EAEEF6\]:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark .border-\[\#E9E5F1\]:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark .border-\[\#F1F4FA\]:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark .border-\[\#EEF1F7\]:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark .border-\[\#E6EAF4\]:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark .border-slate-200:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark .border-slate-200\/90:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark .border-slate-200\/80:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark .border-slate-100:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark .border-slate-100\/90:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark .border-slate-100\/80:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark .border-slate-300:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark .border-gray-200:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark .border-gray-100:not(.la-invoice-page *):not(.la-direct-print-portal *) {
+  border-color: #2A274B !important;
+}
+
+html.dark .divide-line > :not([hidden]) ~ :not([hidden]),
+html.dark .divide-\[\#F1F4FA\] > :not([hidden]) ~ :not([hidden]),
+html.dark .divide-\[\#E9E5F1\] > :not([hidden]) ~ :not([hidden]),
+html.dark .divide-slate-100 > :not([hidden]) ~ :not([hidden]),
+html.dark .divide-slate-200 > :not([hidden]) ~ :not([hidden]) {
+  border-color: #242144 !important;
+}
+
+/* Typography */
+html.dark .text-navy:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark .text-\[\#1E1B4B\]:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark .text-\[\#14102a\]:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark .text-\[\#0B1B3F\]:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark .text-slate-900:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark .text-slate-800:not(.la-invoice-page *):not(.la-direct-print-portal *) {
+  color: #F1F5F9 !important;
+}
+
+html.dark .text-slate-700:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark .text-slate-600:not(.la-invoice-page *):not(.la-direct-print-portal *) {
+  color: #CBD5E1 !important;
+}
+
+html.dark .text-slate-500:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark .text-\[\#5f587a\]:not(.la-invoice-page *):not(.la-direct-print-portal *) {
+  color: #94A3B8 !important;
+}
+
+html.dark .text-slate-400:not(.la-invoice-page *):not(.la-direct-print-portal *) {
+  color: #7C88A1 !important;
+}
+
+/* Form Inputs, Selects & Textareas */
+html.dark input:not(.la-invoice-page *):not(.la-direct-print-portal *):not([type="checkbox"]):not([type="radio"]):not([type="range"]),
+html.dark select:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark textarea:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark .input:not(.la-invoice-page *):not(.la-direct-print-portal *) {
+  background-color: #100F22 !important;
+  border-color: #2E2B52 !important;
+  color: #F1F5F9 !important;
+}
+
+html.dark input::placeholder,
+html.dark textarea::placeholder {
+  color: #64748B !important;
+}
+
+html.dark input:focus:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark select:focus:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark textarea:focus:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark .input:focus:not(.la-invoice-page *):not(.la-direct-print-portal *) {
+  background-color: #161430 !important;
+  border-color: #8B5CF6 !important;
+}
+
+/* Soft Brand & Semantic Tints in Dark Mode */
+html.dark .bg-\[\#F5F3FF\]:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark .bg-\[\#EEF2FF\]:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark .bg-violet-50:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark .bg-indigo-50:not(.la-invoice-page *):not(.la-direct-print-portal *) {
+  background-color: rgba(124, 58, 237, 0.16) !important;
+}
+
+html.dark .bg-blue-50:not(.la-invoice-page *):not(.la-direct-print-portal *) {
+  background-color: rgba(59, 130, 246, 0.16) !important;
+}
+
+html.dark .bg-emerald-50:not(.la-invoice-page *):not(.la-direct-print-portal *) {
+  background-color: rgba(16, 185, 129, 0.15) !important;
+}
+
+html.dark .bg-amber-50:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark .bg-orange-50:not(.la-invoice-page *):not(.la-direct-print-portal *) {
+  background-color: rgba(245, 158, 11, 0.16) !important;
+}
+
+html.dark .bg-rose-50:not(.la-invoice-page *):not(.la-direct-print-portal *) {
+  background-color: rgba(244, 63, 94, 0.16) !important;
+}
+
+html.dark .bg-purple-50:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark .bg-violet-100:not(.la-invoice-page *):not(.la-direct-print-portal *) {
+  background-color: rgba(139, 92, 246, 0.18) !important;
+}
+
+html.dark .bg-blue-100:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark .bg-sky-50:not(.la-invoice-page *):not(.la-direct-print-portal *) {
+  background-color: rgba(59, 130, 246, 0.18) !important;
+}
+
+html.dark .bg-teal-50:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark .bg-emerald-100:not(.la-invoice-page *):not(.la-direct-print-portal *) {
+  background-color: rgba(16, 185, 129, 0.18) !important;
+}
+
+html.dark .bg-amber-100:not(.la-invoice-page *):not(.la-direct-print-portal *) {
+  background-color: rgba(245, 158, 11, 0.2) !important;
+}
+
+html.dark .bg-rose-100:not(.la-invoice-page *):not(.la-direct-print-portal *) {
+  background-color: rgba(244, 63, 94, 0.2) !important;
+}
+
+html.dark .text-\[\#6D28D9\]:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark .text-\[\#4F46E5\]:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark .text-\[\#5B21B6\]:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark .text-violet-700:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark .text-indigo-700:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark .text-purple-700:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark .text-brand:not(.la-invoice-page *):not(.la-direct-print-portal *) {
+  color: #C4B5FD !important;
+}
+
+html.dark .text-\[\#2563EB\]:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark .text-blue-700:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark .text-sky-700:not(.la-invoice-page *):not(.la-direct-print-portal *) {
+  color: #93C5FD !important;
+}
+
+html.dark .text-emerald-700:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark .text-emerald-600:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark .text-teal-700:not(.la-invoice-page *):not(.la-direct-print-portal *) {
+  color: #6EE7B7 !important;
+}
+
+html.dark .text-amber-700:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark .text-amber-800:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark .text-orange-700:not(.la-invoice-page *):not(.la-direct-print-portal *) {
+  color: #FCD34D !important;
+}
+
+html.dark .text-rose-700:not(.la-invoice-page *):not(.la-direct-print-portal *),
+html.dark .text-rose-600:not(.la-invoice-page *):not(.la-direct-print-portal *) {
+  color: #FDA4AF !important;
+}
+
+/* Recharts Grid & Axis in Dark Mode */
+html.dark .recharts-cartesian-grid line {
+  stroke: #242144 !important;
+}
+html.dark .recharts-text {
+  fill: #94A3B8 !important;
+}
+
+/* KPI Cards, Pastel Summary Boxes & Kanban Columns in Dark Mode ONLY */
+html.dark .kpi-tone-blue {
+  background-image: linear-gradient(135deg, #16213E 0%, #141D35 50%, #11182D 100%) !important;
+  border-color: #243763 !important;
+}
+html.dark .kpi-tone-blue .kpi-icon-box {
+  background-color: rgba(59, 130, 246, 0.2) !important;
+  color: #60A5FA !important;
+}
+
+html.dark .kpi-tone-violet {
+  background-image: linear-gradient(135deg, #1F183D 0%, #1B1534 50%, #17122C 100%) !important;
+  border-color: #372B66 !important;
+}
+html.dark .kpi-tone-violet .kpi-icon-box {
+  background-color: rgba(139, 92, 246, 0.22) !important;
+  color: #C4B5FD !important;
+}
+
+html.dark .kpi-tone-emerald,
+html.dark .pastel-emerald {
+  background-image: linear-gradient(135deg, #102922 0%, #0E241E 50%, #0C1F1A 100%) !important;
+  border-color: #1B4A3C !important;
+}
+html.dark .kpi-tone-emerald .kpi-icon-box,
+html.dark .pastel-emerald .pastel-icon {
+  background-color: rgba(16, 185, 129, 0.2) !important;
+  color: #34D399 !important;
+}
+
+html.dark .kpi-tone-amber,
+html.dark .pastel-amber {
+  background-image: linear-gradient(135deg, #2C2012 0%, #261B10 50%, #20170E 100%) !important;
+  border-color: #573D1E !important;
+}
+html.dark .kpi-tone-amber .kpi-icon-box,
+html.dark .pastel-amber .pastel-icon {
+  background-color: rgba(245, 158, 11, 0.2) !important;
+  color: #FBBF24 !important;
+}
+
+html.dark .kpi-tone-rose {
+  background-image: linear-gradient(135deg, #2F1523 0%, #29131E 50%, #221019 100%) !important;
+  border-color: #5C253F !important;
+}
+html.dark .kpi-tone-rose .kpi-icon-box {
+  background-color: rgba(244, 63, 94, 0.2) !important;
+  color: #FB7185 !important;
+}
+
+html.dark .pastel-violet {
+  background-image: linear-gradient(135deg, #1F183D 0%, #17122C 100%) !important;
+  border-color: #372B66 !important;
+}
+html.dark .pastel-violet .pastel-icon {
+  background-color: rgba(139, 92, 246, 0.22) !important;
+  color: #C4B5FD !important;
+}
+
+html.dark .kpi-card .kpi-label {
+  color: #CBD5E1 !important;
+}
+html.dark .kpi-card .kpi-value {
+  color: #F1F5F9 !important;
+}
+html.dark .kpi-card .kpi-chevron {
+  background-color: rgba(255, 255, 255, 0.1) !important;
+  color: #94A3B8 !important;
+}
+html.dark .kpi-card:hover .kpi-chevron {
+  background-color: rgba(255, 255, 255, 0.18) !important;
+  color: #C4B5FD !important;
+}
+html.dark .kpi-card .kpi-delta-pos {
+  background-color: rgba(16, 185, 129, 0.2) !important;
+  color: #6EE7B7 !important;
+}
+html.dark .kpi-card .kpi-delta-neg {
+  background-color: rgba(244, 63, 94, 0.2) !important;
+  color: #FDA4AF !important;
+}
+
+html.dark .text-emerald-900:not(.la-invoice-page *):not(.la-direct-print-portal *) {
+  color: #A7F3D0 !important;
+}
+html.dark .text-emerald-700\/80:not(.la-invoice-page *):not(.la-direct-print-portal *) {
+  color: rgba(110, 231, 183, 0.8) !important;
+}
+html.dark .text-amber-700\/80:not(.la-invoice-page *):not(.la-direct-print-portal *) {
+  color: rgba(252, 211, 77, 0.8) !important;
+}
+html.dark .text-\[\#6D28D9\]\/80:not(.la-invoice-page *):not(.la-direct-print-portal *) {
+  color: rgba(196, 181, 253, 0.85) !important;
+}
+
+html.dark .kanban-col {
+  background-color: #141328 !important;
+  border-color: #2A274B !important;
+}
+html.dark .kanban-col--over {
+  background-color: rgba(91, 33, 182, 0.22) !important;
+  border-color: #8B5CF6 !important;
+}

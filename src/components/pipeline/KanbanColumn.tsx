@@ -11,7 +11,7 @@ export default function KanbanColumn({ status, leads, onDropLead, onOpen }) {
       onDragOver={(e) => { e.preventDefault(); setOver(true); }}
       onDragLeave={() => setOver(false)}
       onDrop={(e) => { e.preventDefault(); setOver(false); onDropLead(e.dataTransfer.getData('text/plain'), status); }}
-      className={`w-72 shrink-0 rounded-xl bg-slate-50 border transition ${over ? 'border-brand bg-brand-50/50' : 'border-line'}`}
+      className={`kanban-col w-72 shrink-0 rounded-[5px] bg-slate-50 border transition ${over ? 'kanban-col--over border-brand bg-brand-50/50' : 'border-line'}`}
       aria-label={`${status} column`}
     >
       <header className="px-3 pt-3 pb-2">

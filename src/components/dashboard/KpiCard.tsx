@@ -28,32 +28,32 @@ const TONE_MAP: Record<
   }
 > = {
   blue: {
-    card: 'bg-gradient-to-br from-[#EEF6FF] via-[#E5F0FF] to-[#DCEBFF] border-[#C8DFFE]',
-    iconBox: 'bg-[#CFE3FF] text-[#1D4ED8]',
+    card: 'kpi-tone-blue bg-gradient-to-br from-[#EEF6FF] via-[#E5F0FF] to-[#DCEBFF] border-[#C8DFFE]',
+    iconBox: 'kpi-icon-box bg-[#CFE3FF] text-[#1D4ED8]',
     stroke: '#2563EB',
     fill: 'rgba(37, 99, 235, 0.16)',
   },
   violet: {
-    card: 'bg-gradient-to-br from-[#F6F2FF] via-[#EFEAFF] to-[#E8DFFF] border-[#DACBFE]',
-    iconBox: 'bg-[#E4D4FF] text-[#6D28D9]',
+    card: 'kpi-tone-violet bg-gradient-to-br from-[#F6F2FF] via-[#EFEAFF] to-[#E8DFFF] border-[#DACBFE]',
+    iconBox: 'kpi-icon-box bg-[#E4D4FF] text-[#6D28D9]',
     stroke: '#7C3AED',
     fill: 'rgba(124, 58, 237, 0.16)',
   },
   emerald: {
-    card: 'bg-gradient-to-br from-[#EAFDF2] via-[#E1FAEC] to-[#D6F6E4] border-[#BBEED2]',
-    iconBox: 'bg-[#C6F4DA] text-[#059669]',
+    card: 'kpi-tone-emerald bg-gradient-to-br from-[#EAFDF2] via-[#E1FAEC] to-[#D6F6E4] border-[#BBEED2]',
+    iconBox: 'kpi-icon-box bg-[#C6F4DA] text-[#059669]',
     stroke: '#10B981',
     fill: 'rgba(16, 185, 129, 0.16)',
   },
   amber: {
-    card: 'bg-gradient-to-br from-[#FFF9EA] via-[#FEF3D5] to-[#FDEBC2] border-[#FCE0A2]',
-    iconBox: 'bg-[#FDE5B0] text-[#D97706]',
+    card: 'kpi-tone-amber bg-gradient-to-br from-[#FFF9EA] via-[#FEF3D5] to-[#FDEBC2] border-[#FCE0A2]',
+    iconBox: 'kpi-icon-box bg-[#FDE5B0] text-[#D97706]',
     stroke: '#F59E0B',
     fill: 'rgba(245, 158, 11, 0.16)',
   },
   rose: {
-    card: 'bg-gradient-to-br from-[#FFF1F6] via-[#FFE7F0] to-[#FFDCE9] border-[#FBCBD9]',
-    iconBox: 'bg-[#FFD4E3] text-[#E11D48]',
+    card: 'kpi-tone-rose bg-gradient-to-br from-[#FFF1F6] via-[#FFE7F0] to-[#FFDCE9] border-[#FBCBD9]',
+    iconBox: 'kpi-icon-box bg-[#FFD4E3] text-[#E11D48]',
     stroke: '#F43F5E',
     fill: 'rgba(244, 63, 94, 0.16)',
   },
@@ -126,18 +126,18 @@ export default function KpiCard({
           <div className={cx('h-8 w-8 shrink-0 rounded-[5px] flex items-center justify-center shadow-2xs transition-transform duration-300 group-hover:scale-110', theme.iconBox)}>
             <Icon className="h-4 w-4 stroke-[2.2]" />
           </div>
-          <span className="text-[10.5px] font-extrabold text-slate-600 uppercase tracking-wider leading-tight">
+          <span className="kpi-label text-[10.5px] font-extrabold text-slate-600 uppercase tracking-wider leading-tight">
             {label}
           </span>
         </div>
-        <span className="w-5 h-5 rounded-full bg-white/80 text-slate-400 group-hover:text-[#6D28D9] group-hover:bg-white group-hover:translate-x-0.5 flex items-center justify-center shrink-0 transition-all duration-200 shadow-2xs">
+        <span className="kpi-chevron w-5 h-5 rounded-full bg-white/80 text-slate-400 group-hover:text-[#6D28D9] group-hover:bg-white group-hover:translate-x-0.5 flex items-center justify-center shrink-0 transition-all duration-200 shadow-2xs">
           <ChevronRight className="h-3 w-3" />
         </span>
       </div>
 
       {/* Main Value */}
       <div className="my-2">
-        <div className="text-2xl sm:text-[26px] font-extrabold text-[#1E1B4B] tracking-tight tabular-nums leading-none">
+        <div className="kpi-value text-2xl sm:text-[26px] font-extrabold text-[#1E1B4B] tracking-tight tabular-nums leading-none">
           {value}
         </div>
       </div>
@@ -150,8 +150,8 @@ export default function KpiCard({
               className={cx(
                 'inline-flex items-center gap-0.5 text-[10px] font-extrabold px-1.5 py-0.5 rounded-[5px] shrink-0',
                 delta >= 0
-                  ? 'bg-emerald-100/90 text-emerald-700'
-                  : 'bg-rose-100/90 text-rose-700'
+                  ? 'kpi-delta-pos bg-emerald-100/90 text-emerald-700'
+                  : 'kpi-delta-neg bg-rose-100/90 text-rose-700'
               )}
             >
               {delta >= 0 ? (

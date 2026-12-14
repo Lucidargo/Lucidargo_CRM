@@ -7,6 +7,7 @@ import { SidebarContext } from '../../context/SidebarContext';
 import { useModule } from '../../context/ModuleContext';
 import useAuth from '../../hooks/useAuth';
 import Avatar from '../common/Avatar';
+import ThemeToggle from '../common/ThemeToggle';
 import { cx } from '../../utils/helpers';
 
 const MODULE_CONFIG = [
@@ -103,6 +104,9 @@ export default function Header() {
       </form>
 
       <div className="ml-auto flex items-center gap-2.5 sm:gap-3">
+        {/* Dark / Light Mode Toggle (Left near Module Switcher) */}
+        <ThemeToggle />
+
         {/* Module Switcher Pill */}
         <div className="relative">
           <button
